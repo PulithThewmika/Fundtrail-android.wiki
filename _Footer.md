@@ -1,0 +1,1 @@
+<sub>FundTrail · Kotlin · Jetpack Compose · Firebase · [Repository](https://github.com/PulithThewmika/Fundtrail-android) · [Releases](https://github.com/PulithThewmika/Fundtrail-android/releases) · [Roadmap board](https://github.com/users/PulithThewmika/projects/5) · Source documents in [`Docs/`](https://github.com/PulithThewmika/Fundtrail-android/tree/main/Docs)</sub>
